@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Hobby Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <h1>Event & Hobby Gallery</h1>
+  <p>Capturing moments from tech events, travel, creativity, and life.</p>
+</header>
+
+<section class="filters">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="tech">Tech</button>
+  <button data-filter="travel">Travel</button>
+  <button data-filter="art">Art</button>
+</section>
+
+<main class="gallery">
+  <!-- Image Cards -->
+  <div class="card tech"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475"><span>Tech Conference</span></div>
+  <div class="card travel"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"><span>Desert Travel</span></div>
+  <div class="card art"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"><span>Creative Workspace</span></div>
+  <div class="card tech"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786"><span>Team Collaboration</span></div>
+  <div class="card travel"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"><span>Ocean View</span></div>
+  <div class="card art"><img src="https://images.unsplash.com/photo-1526318472351-bc6c2c8d8f0a"><span>Abstract Art</span></div>
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <img id="lightbox-img" />
+</div>
+
+<footer>
+  <p>© 2026 | Hobby Gallery Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
